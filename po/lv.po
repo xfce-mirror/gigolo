@@ -42,7 +42,7 @@ msgstr "Rādīt versijas informāciju"
 
 #: src/main.c:128
 msgid "- a simple frontend to easily connect to remote filesystems"
-msgstr "- vienkārša saskarne ērtai pievienošanai attālām failu sistēmām"
+msgstr "- vienkārša saskarne ērtai pievienošanai attālām datņu sistēmām"
 
 #: src/common.c:71
 msgid "Unix Device"
@@ -100,7 +100,7 @@ msgstr "Pievienojas „%s”"
 #: src/window.c:428
 msgid ""
 "A simple frontend to easily connect/mount to local and remote filesystems"
-msgstr "Vienkārša saskarne ērtai pievienošanai/montēšanai lokālām un attālām failu sistēmām"
+msgstr "Vienkārša saskarne ērtai pievienošanai/montēšanai lokālām un attālām datņu sistēmām"
 
 #: src/window.c:432
 msgid "translator-credits"
@@ -361,7 +361,7 @@ msgstr "_Mape:"
 msgid ""
 "This is not used for the actual mount, only necessary for opening the mount "
 "point in a file browser"
-msgstr "Netiek izmantots pašā montēšanā, vajadzīgs tikai montēšanas punkta atvēršanai failu pārlūkā"
+msgstr "Netiek izmantots pašā montēšanā, vajadzīgs tikai montēšanas punkta atvēršanai datņu pārlūkā"
 
 #: src/bookmarkeditdialog.c:1087
 msgid "_Domain:"
@@ -410,7 +410,7 @@ msgstr "Vispārīgi"
 #. Row
 #: src/preferencesdialog.c:334
 msgid "_File Manager"
-msgstr "_Failu pārvaldnieks"
+msgstr "_Datņu pārvaldnieks"
 
 #: src/preferencesdialog.c:345
 msgid "Enter the name of a program to use to open or view mount points"
@@ -494,7 +494,7 @@ msgstr "Sti_ls"
 
 #: src/preferencesdialog.c:439
 msgid "_Orientation"
-msgstr "_Novietojums"
+msgstr "Orie_ntācija"
 
 #: src/preferencesdialog.c:495
 msgid "Preferences"
@@ -581,7 +581,7 @@ msgstr "Pievienoties atlasītajai grāmatzīmei"
 
 #: src/gigolo.ui:23
 msgid "_File"
-msgstr "_Fails"
+msgstr "_Datne"
 
 #: src/gigolo.ui:33 src/gigolo.ui:375 src/gigolo.ui:522
 msgid "_Quit"
@@ -669,7 +669,7 @@ msgstr "Atvērt grāmatzīmju pārvaldnieku, lai pievienotu, rediģētu vai dzē
 
 #: src/gigolo.ui:336
 msgid "Open the selected resource with a file manager"
-msgstr "Atvērt atlasīto resursu failu pārvaldniekā"
+msgstr "Atvērt atlasīto resursu datņu pārvaldniekā"
 
 #: src/gigolo.ui:350
 msgid "Start a terminal from here"
@@ -693,8 +693,8 @@ msgstr "GIO/GVfs saskarne"
 
 #: gigolo.desktop.in:7
 msgid "A simple frontend to easily connect to remote filesystems"
-msgstr "Vienkārša saskarne ērtai pievienošanai attālām failu sistēmām"
+msgstr "Vienkārša saskarne ērtai pievienošanai attālām datņu sistēmām"
 
 #: gigolo.desktop.in:13
 msgid "remote;filesystem;connect;network;GIO;GVfs;file;manager;"
-msgstr "attāls;failu sistēma;pievienoties;tīkls;fails;pārvaldnieks;remote;filesystem;connect;network;GIO;GVfs;file;manager;"
+msgstr "attāls;datņu sistēma;pievienoties;tīkls;datne;pārvaldnieks;remote;filesystem;connect;network;GIO;GVfs;file;manager;"
