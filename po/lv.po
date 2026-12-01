@@ -100,7 +100,7 @@ msgstr "Pievienojas „%s”"
 #: src/window.c:428
 msgid ""
 "A simple frontend to easily connect/mount to local and remote filesystems"
-msgstr "Vienkārša saskarne ērtai pievienošanai/montēšanai lokālām un attālām datņu sistēmām"
+msgstr "Vienkārša saskarne ērtai pievienošanai/piemontēšanai lokālām un attālām datņu sistēmām"
 
 #: src/window.c:432
 msgid "translator-credits"
@@ -361,7 +361,7 @@ msgstr "_Mape:"
 msgid ""
 "This is not used for the actual mount, only necessary for opening the mount "
 "point in a file browser"
-msgstr "Netiek izmantots pašā montēšanā, vajadzīgs tikai montēšanas punkta atvēršanai datņu pārlūkā"
+msgstr "Netiek izmantots pašā piemontēšanā, vajadzīgs tikai montēšanas punkta atvēršanai datņu pārlūkā"
 
 #: src/bookmarkeditdialog.c:1087
 msgid "_Domain:"
