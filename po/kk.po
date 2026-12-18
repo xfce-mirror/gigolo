@@ -20,11 +20,11 @@ msgstr ""
 
 #: src/main.c:50
 msgid "Connect all bookmarks marked as 'auto connect' and exit"
-msgstr "'автоматты қосылу' ретінде белгіленген барлық бетбелгілерге қосылу және шығу"
+msgstr "Автоматты түрде қосылу белгісі қойылған барлық бетбелгіге қосылу және шығу"
 
 #: src/main.c:51
 msgid "Ignore running instances, enforce opening a new instance"
-msgstr "Орындалып тұрған даналарды ескермеу, жаңа дананы ашуды мәжбүрлеу"
+msgstr "Іске қосылған даналарды елемей, міндетті түрде жаңа дана ашу"
 
 #: src/main.c:52
 msgid "Print a list of supported URI schemes"
@@ -36,7 +36,7 @@ msgstr "Көбірек ақпаратты шығару"
 
 #: src/main.c:54
 msgid "Show version information"
-msgstr "Нұсқа ақпаратын көрсету"
+msgstr "Нұсқа туралы ақпаратты көрсету"
 
 #: src/main.c:128
 msgid "- a simple frontend to easily connect to remote filesystems"
@@ -88,17 +88,17 @@ msgstr "Фотосуреттер"
 
 #: src/common.c:93
 msgid "Custom Location"
-msgstr "Таңдауыңызша орналасу"
+msgstr "Пайдаланушылық орын"
 
 #: src/window.c:274
 #, c-format
 msgid "Connecting to \"%s\""
-msgstr "\"%s\" адресіне қосылуда"
+msgstr "«%s» адресіне қосылуда"
 
 #: src/window.c:428
 msgid ""
 "A simple frontend to easily connect/mount to local and remote filesystems"
-msgstr "Жергілікті және қашықтағы файлдық жүйелерге оңай қосылуға/тіркеуге арналған қарапайым интерфейс"
+msgstr "Жергілікті және қашықтағы файлдық жүйелерге оңай қосылуға және оларды тіркеуге арналған қарапайым интерфейс"
 
 #: src/window.c:432
 msgid "translator-credits"
@@ -116,12 +116,12 @@ msgstr "Gigolo GVfs ұсынатын келесі хаттамаларды қо�
 
 #: src/window.c:499 src/gigolo.ui:237
 msgid "Supported Protocols"
-msgstr "Қолдауы бар хаттамалар"
+msgstr "Қолдау көрсетілетін хаттамалар"
 
 #: src/window.c:601 src/window.c:660
 #, c-format
 msgid "The command '%s' failed"
-msgstr "'%s' командасы қатемен аяқталды"
+msgstr "«%s» командасын орындау сәтсіз аяқталды"
 
 #: src/window.c:602 src/window.c:635 src/window.c:648 src/window.c:661
 #: src/window.c:858 src/bookmarkeditdialog.c:207 src/bookmarkeditdialog.c:226
@@ -137,7 +137,7 @@ msgstr "Жарамсыз терминал командасы"
 #: src/window.c:647
 #, c-format
 msgid "No default location available for \"%s\""
-msgstr "\"%s\" үшін қолжетімді әдепкі орын жоқ"
+msgstr "«%s» үшін қолжетімді бастапқы орын жоқ"
 
 #: src/window.c:767
 msgid "Edit _Bookmark"
@@ -149,7 +149,7 @@ msgstr "_Бетбелгіні жасау"
 
 #: src/window.c:1531
 msgid "Connected"
-msgstr "Байланысқан"
+msgstr "Қосылған"
 
 #: src/window.c:1540 src/bookmarkdialog.c:307
 msgid "Service Type"
@@ -169,7 +169,7 @@ msgstr "Gigolo"
 
 #: src/settings.c:688
 msgid "Move it now?"
-msgstr "Оны қа_зір жылжыту керек пе?"
+msgstr "Оны қазір жылжыту керек пе?"
 
 #: src/settings.c:689
 msgid "Gigolo needs to move your old configuration directory before starting."
@@ -180,7 +180,7 @@ msgstr "Gigolo іске қосылмас бұрын ескі баптаулар 
 msgid ""
 "Your old configuration directory \"%s\" could not be moved to \"%s\" (%s). "
 "Please move manually the directory to the new location."
-msgstr "Сіздің ескі \"%s\" баптаулар бумасын \"%s\" (%s) орнына жылжыту мүмкін болмады. Буманы жаңа орынға қолмен жылжытыңыз."
+msgstr "Ескі «%s» баптаулар бумасын «%s» орнына жылжыту мүмкін болмады (%s). Буманы жаңа орынға қолмен жылжытыңыз."
 
 #: src/settings.c:700
 msgid "Warning"
@@ -216,7 +216,7 @@ msgstr "Порты"
 
 #: src/bookmarkdialog.c:331
 msgid "Auto-Connect"
-msgstr "Автобайланысу"
+msgstr "Автоматты түрде қосылу"
 
 #: src/bookmarkdialog.c:339
 msgid "Username"
@@ -249,7 +249,7 @@ msgstr "_Жабу"
 
 #: src/bookmarkeditdialog.c:208
 msgid "You must enter a name for the bookmark."
-msgstr "Бетбелгі үшін атауды енгізуіңіз керек."
+msgstr "Бетбелгі атауын енгізіңіз."
 
 #: src/bookmarkeditdialog.c:227
 msgid ""
@@ -258,15 +258,15 @@ msgstr "Енгізілген бетбелгі атауы қолданыста. �
 
 #: src/bookmarkeditdialog.c:240
 msgid "You must enter a server address or name."
-msgstr "Сервер адресін немесе атауын енгізуіңіз керек."
+msgstr "Сервер адресін немесе атауын енгізіңіз."
 
 #: src/bookmarkeditdialog.c:251
 msgid "You must enter a share name."
-msgstr "Ортақ ресурс атауын енгізуіңіз керек."
+msgstr "Ортақ ресурс атауын енгізіңіз."
 
 #: src/bookmarkeditdialog.c:262
 msgid "You must enter a valid URI for the connection."
-msgstr "Қосылу үшін дұрыс URI енгізуіңіз керек."
+msgstr "Қосылу үшін жарамды URI енгізіңіз."
 
 #: src/bookmarkeditdialog.c:522
 msgid "_Device:"
@@ -290,7 +290,7 @@ msgstr "_ОК"
 
 #: src/bookmarkeditdialog.c:803
 msgid "Connect to Server"
-msgstr "Серверге байланысты орнату"
+msgstr "Серверге қосылу"
 
 #: src/bookmarkeditdialog.c:805
 msgid "Co_nnect"
@@ -315,7 +315,7 @@ msgstr "Тү_с:"
 
 #: src/bookmarkeditdialog.c:994
 msgid "Au_to-Connect:"
-msgstr "А_втоматты қосылу:"
+msgstr "А_втоматты түрде қосылу:"
 
 #. Connection Settings
 #: src/bookmarkeditdialog.c:1005
@@ -349,7 +349,7 @@ msgstr "_Порт:"
 
 #: src/bookmarkeditdialog.c:1076
 msgid "Set the port to 0 to use the default port"
-msgstr "Әдепкі портты қолдану үшін портты 0 деп орнатыңыз"
+msgstr "Бастапқы портты қолдану үшін портты 0 деп орнатыңыз"
 
 #: src/bookmarkeditdialog.c:1078
 msgid "_Folder:"
@@ -359,7 +359,7 @@ msgstr "Бу_ма:"
 msgid ""
 "This is not used for the actual mount, only necessary for opening the mount "
 "point in a file browser"
-msgstr "Бұл нақты тіркеу үшін қолданылмайды, тек тіркеу нүктесін файлдық барузерде ашу үшін қажет"
+msgstr "Бұл параметр тіркеу кезінде қолданылмайды. Ол тіркеу нүктесін файл браузерінде ашу үшін ғана қажет"
 
 #: src/bookmarkeditdialog.c:1087
 msgid "_Domain:"
@@ -383,15 +383,15 @@ msgstr "Екеуі де"
 
 #: src/preferencesdialog.c:147
 msgid "Both horizontal"
-msgstr "Екеуі де жатық"
+msgstr "Екеуі де горизонталды"
 
 #: src/preferencesdialog.c:166
 msgid "Horizontal"
-msgstr "Жатық"
+msgstr "Горизонталды"
 
 #: src/preferencesdialog.c:167
 msgid "Vertical"
-msgstr "Тік"
+msgstr "Вертикалды"
 
 #: src/preferencesdialog.c:186
 msgid "Symbols"
@@ -408,7 +408,7 @@ msgstr "Жалпы"
 #. Row
 #: src/preferencesdialog.c:334
 msgid "_File Manager"
-msgstr "_Файлдар басқарушысы"
+msgstr "_Файл басқарушысы"
 
 #: src/preferencesdialog.c:345
 msgid "Enter the name of a program to use to open or view mount points"
@@ -426,25 +426,25 @@ msgstr "Тіркеу нүктелерін терминалда ашу үшін �
 #. Row
 #: src/preferencesdialog.c:370
 msgid "_Bookmark Auto-Connect Interval"
-msgstr "Бетбелгілердің өздігінен қосылу _аралығы"
+msgstr "Бетбелгілерге автоматты түрде қосылу _аралығы"
 
 #: src/preferencesdialog.c:376
 msgid ""
 "How often to try auto connecting bookmarks, in seconds. Zero disables "
 "checking."
-msgstr "Бетбелгілерге өздігінен қосылуды қаншалықты жиі (секундпен) көру керек. Нөл тексеруді сөндіреді."
+msgstr "Бетбелгілерге автоматты түрде қосылу әрекеттерінің аралығы (секундпен). 0 мәні тексеруді сөндіреді."
 
 #: src/preferencesdialog.c:387
 msgid "Interface"
-msgstr "Сыртқы түрі"
+msgstr "Интерфейс"
 
 #: src/preferencesdialog.c:389
 msgid "_Save window position and geometry"
-msgstr "Терезе_лер орналасуын мен өлшемдерін сақтау"
+msgstr "Терезе_лердің орны мен өлшемін сақтау"
 
 #: src/preferencesdialog.c:390
 msgid "Saves the window position and geometry and restores it at the start"
-msgstr "Терезелер орнал_асқан орнын мен өлшемдерін сақтап, қосылғанда орнату"
+msgstr "Терезенің орны мен өлшемін сақтап, іске қосылғанда қалпына келтіру"
 
 #: src/preferencesdialog.c:393
 msgid "Show status _icon in the Notification Area"
@@ -452,27 +452,27 @@ msgstr "Хабарландыру аймағында қалып-күй _таңб�
 
 #: src/preferencesdialog.c:396
 msgid "Start _minimized in the Notification Area"
-msgstr "Тре_йге жасырылған күйінде қосылу"
+msgstr "Жүйелік тре_йге жасырылған күйде іске қосу"
 
 #: src/preferencesdialog.c:401
 msgid "Show side panel"
-msgstr "Бүйір панелін көрсету"
+msgstr "Бүйірлік панельді көрсету"
 
 #: src/preferencesdialog.c:402
 msgid ""
 "Whether to show a side panel for browsing the local network for available "
 "Samba/Windows shares and a bookmark list"
-msgstr "Қолжетімді Samba/Windows ресурстарын және бетбелгілер тізімін жергілікті желіден шолу үшін бүйір панелін көрсету-көрсетпеу"
+msgstr "Жергілікті желідегі қолжетімді Samba/Windows ресурстары мен бетбелгілерді шолуға арналған бүйірлік панельді көрсету"
 
 #: src/preferencesdialog.c:405
 msgid "Show auto-connect error messages"
-msgstr "Өздігінен қосылу қате хабарларын көрсету"
+msgstr "Автоматты түрде қосылу қателері туралы хабарламаларды көрсету"
 
 #: src/preferencesdialog.c:406
 msgid ""
 "Whether to show error message dialogs when auto-connecting of bookmarks "
 "fails"
-msgstr "Бетбелгілерге өздігінен қосылу сәтсіз аяқталған кезде қате туралы хабар сұхбат терезелерін көрсету-көрсетпеу"
+msgstr "Бетбелгілерге автоматты түрде қосылу сәтсіз аяқталғанда қате туралы сұхбат терезелерін көрсету"
 
 #: src/preferencesdialog.c:409
 msgid "_Connection List Mode"
@@ -480,11 +480,11 @@ msgstr "Қосылымдар тізімінің _режимі"
 
 #: src/preferencesdialog.c:425
 msgid "Toolbar"
-msgstr "Панель"
+msgstr "Саймандар панелі"
 
 #: src/preferencesdialog.c:427
 msgid "Show _toolbar"
-msgstr "_Панелді көрсету"
+msgstr "Саймандар _панелін көрсету"
 
 #: src/preferencesdialog.c:430
 msgid "St_yle"
@@ -525,16 +525,16 @@ msgstr "белгісіз"
 #: src/backendgvfs.c:451 src/backendgvfs.c:559
 #, c-format
 msgid "Connecting to \"%s\" failed."
-msgstr "\"%s\" нысанына қосылу сәтсіз аяқталды."
+msgstr "«%s» нысанына қосылу сәтсіз аяқталды."
 
 #: src/backendgvfs.c:488
 #, c-format
 msgid "Disconnecting from \"%s\" failed."
-msgstr "\"%s\" нысанынан ажырату сәтсіз аяқталды."
+msgstr "«%s» нысанынан ажырату сәтсіз аяқталды."
 
 #: src/mountdialog.c:93
 msgid "Connecting"
-msgstr "Байланыс орнату"
+msgstr "Қосылуда"
 
 #: src/browsenetworkpanel.c:181
 msgid "No Workgroups found"
@@ -551,7 +551,7 @@ msgstr "Хосттар табылмады"
 #: src/browsenetworkpanel.c:437 src/gigolo.ui:157 src/gigolo.ui:490
 #: src/gigolo.ui:572
 msgid "_Connect"
-msgstr "_Жалғау"
+msgstr "Қо_сылу"
 
 #: src/browsenetworkpanel.c:480
 msgid "Connect to the selected share"
@@ -595,7 +595,7 @@ msgstr "_Баптаулар"
 
 #: src/gigolo.ui:84
 msgid "_View"
-msgstr "_Түрі"
+msgstr "Кө_рініс"
 
 #: src/gigolo.ui:94
 msgid "_Toolbar"
@@ -603,7 +603,7 @@ msgstr "Саймандар _панелі"
 
 #: src/gigolo.ui:102
 msgid "Side _Panel"
-msgstr "Бү_йір панелі"
+msgstr "Бү_йірлік панель"
 
 #: src/gigolo.ui:110
 msgid "Status _Icon"
@@ -611,7 +611,7 @@ msgstr "Қалып-күй _таңбашасы"
 
 #: src/gigolo.ui:124
 msgid "View as _Symbols"
-msgstr "_Таңбалар ретінде қарау"
+msgstr "_Таңбалар түрінде көрсету"
 
 #: src/gigolo.ui:133
 msgid "View as _Detailed List"
@@ -651,7 +651,7 @@ msgstr "Интернеттегі көмек"
 
 #: src/gigolo.ui:251
 msgid "About"
-msgstr "Осы туралы"
+msgstr "Бағдарлама туралы"
 
 #: src/gigolo.ui:274
 msgid "Choose a bookmark to connect to"
@@ -663,11 +663,11 @@ msgstr "Таңдалған ресурсты ажырату"
 
 #: src/gigolo.ui:312
 msgid "Open the bookmark manager to add, edit or delete bookmarks"
-msgstr "Бетбелгілерді қосу, түзету немесе өшіру үшін бетбелгілер менеджерін ашу"
+msgstr "Бетбелгілерді қосу, түзету немесе өшіру үшін бетбелгілер басқарушысын ашу"
 
 #: src/gigolo.ui:336
 msgid "Open the selected resource with a file manager"
-msgstr "Таңдалған ресурсты файлдар менеджерімен ашу"
+msgstr "Таңдалған ресурсты файл басқарушысымен ашу"
 
 #: src/gigolo.ui:350
 msgid "Start a terminal from here"
@@ -695,4 +695,4 @@ msgstr "Қашықтағы файлдық жүйелерге оңай қосыл
 
 #: gigolo.desktop.in:13
 msgid "remote;filesystem;connect;network;GIO;GVfs;file;manager;"
-msgstr "remote;filesystem;connect;network;GIO;GVfs;file;manager;қашықтағы;файлдық жүйе;қосылу;желі;файл;менеджер;"
+msgstr "remote;filesystem;connect;network;GIO;GVfs;file;manager;қашықтағы;файлдық жүйе;қосылу;желі;файл;басқарушы;"
