@@ -1,4 +1,0 @@
-# List of source files containing translatable strings but should be ignored.
-
-# gigolo.desktop.in will be translated
-gigolo.desktop.in
