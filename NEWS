@@ -1,3 +1,44 @@
+0.6.1 (2026-12-22)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- Fix --auto-connect flag not working
+- Add missing include
+- cppcheck: Fix unreadVariable
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix memleak
+- cppcheck: Fix invalidPrintfArgType_sint
+- cppcheck: Fix unsignedLessThanZero
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix missing_autoptr_cleanup
+- gobject-linter: Fix missing_implementation
+- Remove dead code
+- Close schemes dialog gracefully on exit
+- Close mount dialog gracefully on exit
+- Close bookmarks dialog gracefully on exit
+- Fix memleak and simplify code
+- Close settings dialog gracefully on exit
+- Do not unref/destroy GtkBuilder items on exit
+- systray: Track icon theme change
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- README.md: Add uninstall info
+- Remove autotools build
+- Translation Updates:
+  Albanian, Amharic, Arabic, Armenian (Armenia), Asturian, Basque,
+  Belarusian, Bulgarian, Catalan, Chinese (China), Chinese (Taiwan),
+  Croatian, Czech, Danish, Dutch, Eastern Armenian, English
+  (Australia), English (Canada), English (United Kingdom), Estonian,
+  Finnish, French, Galician, Georgian, German, Greek, Hebrew,
+  Hungarian, Icelandic, Indonesian, Interlingue, Italian, Japanese,
+  Kazakh, Korean, Lao, Latvian, Lithuanian, Malay, Norwegian Bokmål,
+  Occitan (post 1500), Polish, Portuguese, Portuguese (Brazil),
+  Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish,
+  Telugu, Thai, Turkish, Ukrainian, Urdu, Urdu (Pakistan), Uyghur,
+  Vietnamese
+
 0.6.0 (2025-05-21)
 =====
 Meson has been added as a build system in this release, and the
